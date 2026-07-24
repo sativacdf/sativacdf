@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="banner.png" alt="Sativa Banner" width="100%" />
 
 ```
    _____  ___   _____ ____ _    ___ _
@@ -9,7 +8,7 @@
 ```
 
   <p align="center">
-    <b>Senior Systems & Security Architect | Systems Engineering | Reverse Engineering</b>
+    <b>Senior Systems & Security Architect | Defensive Engineering | Reverse Engineering</b>
   </p>
 </div>
 
@@ -22,10 +21,9 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
@@ -35,28 +33,34 @@
 
 ---
 
-### Open-Source Security & Tooling Ecosystem
+### Security & Open-Source Tools Ecosystem
 
 <table align="center">
   <tr>
+    <td width="50%">
+      <h3 align="center"><code>chronicle.go</code></h3>
+      <p align="center">High-performance security Discord bot featuring secure RAT link client audit, unsanitized template injection remediation, and database encryption.</p>
+    </td>
     <td width="50%">
       <h3 align="center"><code>sativlib</code></h3>
       <p align="center">Enterprise Go security engine (AES-256-GCM, Argon2id, TOTP 2FA, HKDF, Bitmask Scopes).</p>
       <p align="center"><b><a href="https://github.com/sativac/sativlib">View Repository →</a></b></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3 align="center"><code>sativas-scanner</code></h3>
       <p align="center">Parallel Shannon Entropy & regex security scanner CLI for CI/CD credential leak detection.</p>
       <p align="center"><b><a href="https://github.com/sativac/sativas-scanner">View Repository →</a></b></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3 align="center"><code>sativas-proxy</code></h3>
       <p align="center">Rotating proxy gateway with infinite dynamic User-Agent generation & rate-limiting.</p>
       <p align="center"><b><a href="https://github.com/sativac/sativas-proxy">View Repository →</a></b></p>
     </td>
-    <td width="50%">
+  </tr>
+  <tr>
+    <td colspan="2" width="100%">
       <h3 align="center"><code>sativlib-js</code> & <code>sativlib-py</code></h3>
       <p align="center">Node.js/TypeScript & Python security packages with timing-safe auth & AEAD encryption.</p>
       <p align="center"><b><a href="https://github.com/sativac/sativlib-js">Node.js</a> | <a href="https://github.com/sativac/sativlib-py">Python</a></b></p>
@@ -66,11 +70,17 @@
 
 ---
 
-### Platforms & Infrastructure
+### Platforms, Domains & Infrastructure
 
-- [thighs.click](https://thighs.click)
-- [boobs.lat](https://boobs.lat)
-- [sativa.cdf](https://sativa.cdf)
+<div align="center">
+  <img src="spitari_banner.png" alt="Spitari Banner" width="100%" />
+  <br /><br />
+  
+  * **[spitari.win](https://spitari.win)**
+  * **[thighs.click](https://thighs.click)**
+  * **[boobs.lat](https://boobs.lat)**
+  * **[sativa.cdf](https://sativa.cdf)**
+</div>
 
 <div align="center">
   <br />
