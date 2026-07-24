@@ -77,15 +77,19 @@ $$$$$  l$$$$`²$$ssS$$$²' $$$$$$Sb$$$$$'4$$$$$$b)  `$$$$$$'   `²$$ssS$$$²'
 
 ### Platforms, Domains & Infrastructure
 
-<div align="center">
-  * **[spitari.win](https://spitari.win)**
-  * **[thighs.click](https://thighs.click)**
-  * **[boobs.lat](https://boobs.lat)**
-  * **[sativa.cdf](https://sativa.cdf)**
-</div>
+- **[spitari.win](https://spitari.win)**
+- **[thighs.click](https://thighs.click)**
+- **[boobs.lat](https://boobs.lat)**
+- **[sativa.cdf](https://sativa.cdf)**
+
+---
+
+### GitHub Activity & Metrics
 
 <div align="center">
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api?username=sativac&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=00FF66" alt="Sativa's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sativac&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=8A2BE2" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=sativac&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=00FF66" alt="Sativa Stats" />
+  <br /><br />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sativac&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=8A2BE2" alt="Top Languages" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sativac&theme=react-dark&bg_color=0D1117&color=8A2BE2&line=00FF66&point=ffffff&hide_border=true" alt="Sativa Activity Graph" />
 </div>
