@@ -1,43 +1,63 @@
 <div align="center">
-  <img src="banner.jpg" alt="Sativa Banner" width="100%" />
+  <img src="banner.jpg" alt="Sativa Pixel Banner" width="100%" />
 
-  # ⚡ SATIVA (KFU / virtue.fu) ⚡
+  # 🎮 SATIVA (KFU / virtue.fu) 🎮
 
   [![GitHub Stars](https://img.shields.io/github/stars/sativac?style=for-the-badge&color=8A2BE2)](https://github.com/sativac)
   [![Security Sentinel](https://img.shields.io/badge/Security-Hardened-00FF66?style=for-the-badge&logo=github)](https://github.com/sativac/sativas-scanner)
-  [![Status](https://img.shields.io/badge/Status-God_Tier_Dev-FF007F?style=for-the-badge)](https://github.com/sativac)
+  [![CS2 / Minecraft](https://img.shields.io/badge/Stack-Gaming_%26_Security-FF007F?style=for-the-badge)](https://github.com/sativac)
 
   <p align="center">
-    <b>Senior Systems & Security Architect | Systems Engineering | Defensive Engineering</b>
+    <b>Senior Systems Security Architect | Developer & Reverse Engineer</b>
   </p>
 </div>
 
 ---
 
-### 🛡️ Open-Source Security & Tooling Ecosystem
+### 🧰 Languages & Tech Stack
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</div>
+
+---
+
+### 🛡️ Security & Open-Source Tools
 
 <table align="center">
   <tr>
     <td width="50%">
       <h3 align="center"><code>sativlib</code></h3>
-      <p align="center">Enterprise defensive security, AES-256-GCM cryptography, Argon2id, TOTP 2FA, HKDF, and context sandboxing core library for Go.</p>
+      <p align="center">Enterprise Go security engine (AES-256-GCM, Argon2id, TOTP 2FA, HKDF, Bitmask Scopes).</p>
       <p align="center"><b><a href="https://github.com/sativac/sativlib">View Repository →</a></b></p>
     </td>
     <td width="50%">
       <h3 align="center"><code>sativas-scanner</code></h3>
-      <p align="center">Parallel Shannon Entropy & regex security scanner CLI for detecting hardcoded secrets, AST injections, and token leaks in CI/CD.</p>
+      <p align="center">Parallel Shannon Entropy & regex security scanner CLI for CI/CD credential leak detection.</p>
       <p align="center"><b><a href="https://github.com/sativac/sativas-scanner">View Repository →</a></b></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3 align="center"><code>sativas-proxy</code></h3>
-      <p align="center">High-speed rotating proxy gateway featuring infinite dynamic User-Agent generation, token bucket rate-limiting, and CONNECT tunneling.</p>
+      <p align="center">Rotating proxy gateway with infinite dynamic User-Agent generation & rate-limiting.</p>
       <p align="center"><b><a href="https://github.com/sativac/sativas-proxy">View Repository →</a></b></p>
     </td>
     <td width="50%">
       <h3 align="center"><code>sativlib-js</code> & <code>sativlib-py</code></h3>
-      <p align="center">Cross-platform security libraries bringing timing-safe verification, AEAD encryption, and JWT validation to Node.js & Python.</p>
+      <p align="center">Node.js/TypeScript & Python security packages with timing-safe auth & AEAD encryption.</p>
       <p align="center"><b><a href="https://github.com/sativac/sativlib-js">Node.js</a> | <a href="https://github.com/sativac/sativlib-py">Python</a></b></p>
     </td>
   </tr>
@@ -45,17 +65,7 @@
 
 ---
 
-### 💻 Stack & Engineering Core
-
-```
-  Core Languages  :: Go, TypeScript, Node.js, Python, C/C++, Rust, WebAssembly
-  Security/Crypto :: AES-256-GCM, Argon2id, HKDF, HMAC-SHA256, Constant-Time Auth, TOTP 2FA
-  Architecture    :: Concurrent Microservices, Rate-Limiting, Reverse Proxy Tunneling, Sandbox Exec
-```
-
----
-
-### 🌐 Live Platforms & Infrastructure
+### 🌐 Platforms & Creations
 
 - ⚡ **[thighs.click](https://thighs.click)**
 - ⚡ **[boobs.lat](https://boobs.lat)**
