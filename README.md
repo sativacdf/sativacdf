@@ -1,20 +1,21 @@
 <div align="center">
-  <img src="banner.jpg" alt="Sativa Pixel Banner" width="100%" />
+  <img src="banner.png" alt="Sativa Banner" width="100%" />
 
-  # 🎮 SATIVA (KFU / virtue.fu) 🎮
-
-  [![GitHub Stars](https://img.shields.io/github/stars/sativac?style=for-the-badge&color=8A2BE2)](https://github.com/sativac)
-  [![Security Sentinel](https://img.shields.io/badge/Security-Hardened-00FF66?style=for-the-badge&logo=github)](https://github.com/sativac/sativas-scanner)
-  [![CS2 / Minecraft](https://img.shields.io/badge/Stack-Gaming_%26_Security-FF007F?style=for-the-badge)](https://github.com/sativac)
+```
+   _____  ___   _____ ____ _    ___ _
+  / __/ \/ / \ / / _ / __/ |  / (_) |
+ _\ \/ / \  / \/ / __/ _/| | / / / / 
+/___/_/_/  \/  /_/ /___/ |___/_/_/_/ 
+```
 
   <p align="center">
-    <b>Senior Systems Security Architect | Developer & Reverse Engineer</b>
+    <b>Senior Systems & Security Architect | Systems Engineering | Reverse Engineering</b>
   </p>
 </div>
 
 ---
 
-### 🧰 Languages & Tech Stack
+### Languages & Tech Stack
 
 <div align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
@@ -34,7 +35,7 @@
 
 ---
 
-### 🛡️ Security & Open-Source Tools
+### Open-Source Security & Tooling Ecosystem
 
 <table align="center">
   <tr>
@@ -65,11 +66,11 @@
 
 ---
 
-### 🌐 Platforms & Creations
+### Platforms & Infrastructure
 
-- ⚡ **[thighs.click](https://thighs.click)**
-- ⚡ **[boobs.lat](https://boobs.lat)**
-- ⚡ **[sativa.cdf](https://sativa.cdf)**
+- [thighs.click](https://thighs.click)
+- [boobs.lat](https://boobs.lat)
+- [sativa.cdf](https://sativa.cdf)
 
 <div align="center">
   <br />
