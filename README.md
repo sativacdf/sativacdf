@@ -87,9 +87,9 @@ $$$$$  l$$$$`²$$ssS$$$²' $$$$$$Sb$$$$$'4$$$$$$b)  `$$$$$$'   `²$$ssS$$$²'
 ### GitHub Activity & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=sativac&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=00FF66" alt="Sativa Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=sativac&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3B30&icon_color=FF3B30" alt="Sativa Stats" />
   <br /><br />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sativac&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=8A2BE2" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sativac&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF3B30" alt="Top Languages" />
   <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sativac&theme=react-dark&bg_color=0D1117&color=8A2BE2&line=00FF66&point=ffffff&hide_border=true" alt="Sativa Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sativac&theme=react-dark&bg_color=0D1117&color=FF3B30&line=FF3B30&point=ffffff&hide_border=true" alt="Sativa Activity Graph" />
 </div>
